@@ -6,6 +6,6 @@ This repository holds only the built web game. The source code lives in the priv
 `alexoviedo/CouchSurfers` repository; do not edit files here by hand. Each deploy
 replaces the whole site via `tools/deploy-demo.sh` in the source repository.
 
-Built from CouchSurfers commit `429521d`.
+Built from CouchSurfers commit `d2154a3`.
 
 WebXR (Quest 3): open the link above in the Quest Browser and press **Enter VR**.
